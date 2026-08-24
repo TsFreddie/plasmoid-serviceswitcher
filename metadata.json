@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Id": "org.tsfreddie.serviceswitcher",
+        "Name": "Service Switcher",
+        "Description": "Monitor and toggle custom services",
+        "Icon": "services",
+        "Version": "1.0",
+        "License": "GPL-2.0-or-later",
+        "Authors": [
+            {
+                "Name": "tsfreddie"
+            }
+        ],
+        "Category": "System Information",
+        "Website": ""
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Category": "SystemInformation",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "SystemServices"
+}
