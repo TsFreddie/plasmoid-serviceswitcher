@@ -358,7 +358,7 @@ PlasmoidItem {
                             parts.push(delegateRoot.unitIsUser ? i18n("user") : i18n("system"));
                             return parts.join(" · ");
                         }
-                        font: Kirigami.Theme.smallestFont
+                        font: Kirigami.Theme.smallFont
                         opacity: 0.7
                     }
 
